@@ -9,4 +9,4 @@ I build web apps and browser extensions with React and TypeScript.
 
 `TypeScript` `React` `Vite` `Tailwind CSS` `TanStack Query` `Zustand` `Vitest` `Playwright`
 
-<sub>The radar shows my last year on GitHub. Each step around the circle is a week, each ring is a day of the week, and bigger blips are busier days. It redraws itself every night. [See how it works](radar/radar.mjs).</sub>
+<sub>The radar shows my last year on GitHub. Each step around the circle is a week, each ring is a day of the week, and bigger blips are busier days. It redraws itself every night. [See how it works](https://github.com/mateuszu/mateuszu/blob/main/radar/radar.mjs).</sub>
